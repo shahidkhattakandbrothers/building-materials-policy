@@ -44,4 +44,5 @@ Email: shahidkhattak960@gmail.com
 
 
 Account Deletion.
+
 "To request deletion of your local account data, please email us at shahidkhattak960@gmail.com with your username. Users can also delete their own account and all associated data directly within the app using the 'Delete Account' feature in the options menu. All data is stored locally on your device; deleting the app will also immediately remove all associated business data."
